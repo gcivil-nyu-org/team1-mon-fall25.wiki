@@ -1,11 +1,52 @@
 ## High-Level Context Diagram
 <img width="792" height="761" alt="ContextDiagram drawio" src="https://github.com/user-attachments/assets/50d51add-a7ca-4b46-86c3-1f62fca67acf" />
 
-# User Personas
+## User Personas
 
-## Admin
-## Attendee
-## Organizer
+### Event Attendee
+
+Event attendees are individuals who use our platform to discover, explore, and purchase tickets for experiences such as concerts, festivals, comedy shows, conferences, community gatherings, workshops, and more. Attendees may browse as guests or create an account for a more personalized and seamless experience.
+Through the platform, attendees can:
+- Search and filter events by date, time, type, price range, organizer, or popularity
+- View event details, images, and schedules
+- Purchase tickets securely
+- Access tickets and event updates
+- Rate events and share feedback with other users
+SimpleTix enables attendees to easily find events that match their interests, enjoy a smooth ticketing process, and engage with communities of shared experiences.
+
+### Event Organizer
+Event organizers are individuals or organizations who use our platform to create, manage, and promote their events. Organizers compose a diverse group of users from professional event promoters, local community leaders, educators, artists, and independent performers.
+
+Though the platform, organizers can:
+
+- Create event posts with detailed information, images, and schedules
+- Establish ticket types, pricing tiers, ticket availability
+- Monitor ticket sales
+- Track attendance
+- Apply promotions such as discounts, and featured listings 
+- Communicate updates directly to registered attendees
+- Collect feedback from users to improve future events
+
+SimpleTix will allow organizers to reach wider audiences, efficiently oversee event planning logistics, and forge relationships with their client base.
+
+### Administrator
+Administrators are super users who oversee and maintain the integrity of the platform. They hold advanced permissions that allow them to create, review, update, and delete both events and user accounts. Administrators play a critical role in ensuring that events meet community standards and platform policies.
+Through the platform, administrators can:
+- Create, update, or remove events and accounts
+- Flag events for policy or guideline violations
+- Require event organizers to address and resolve flagged issues
+- Edit or adjust ticket statuses as necessary (ex:, refunds, cancellations, transfers)
+- Monitor platform activity to prevent misuse or fraudulent behavior
+Provide oversight and support to ensure smooth operation for both organizers and attendees
+SimpleTix empowers administrators to safeguard the platform’s quality, uphold compliance, and maintain trust across the event ecosystem.
+
+
+
+
+
+
+
+
 ###  Accounts – Organizer
 
 Organizers can register, log in, and manage their accounts. They can also edit their profile information, secure their accounts, and delete accounts when necessary.
