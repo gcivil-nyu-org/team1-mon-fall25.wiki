@@ -6,7 +6,7 @@
 ## Admin
 ## Attendee
 ## Organizer
-# Accounts – Organizer
+###  Accounts – Organizer
 
 Organizers can register, log in, and manage their accounts. They can also edit their profile information, secure their accounts, and delete accounts when necessary.
 
@@ -21,7 +21,7 @@ As an event organizer, I want to add an extra layer of security by adding securi
 As an event organizer, I want to create, edit, and update my account profile so that my information is always accurate.
 
 As an event organizer, I want to delete my account so that I can permanently remove my information from the system.
-# Events – Organizer
+### Events – Organizer
 
 Event organizers can manage all aspects of their events, including details, attendees, tickets, media, and communications with participants. They can also handle flagged events and waitlists to ensure smooth operations.
 
@@ -43,7 +43,7 @@ As an event organizer, I want to manage a waitlist so that attendees can join wh
 
 As an event organizer, I want to set event reminders so that attendees are notified before the event and no-shows are reduced.
 
-# Insights – Organizer
+###  Insights – Organizer
 
 Event organizers can gather feedback after events and track key metrics like ticket sales, revenue, and attendance in order to improve performance and make business decisions.
 
@@ -51,7 +51,7 @@ As an event organizer, I want to collect feedback so that I can gather attendee 
 
 As an event organizer, I want to generate sales reports so that I can view revenue, tickets sold, and attendance metrics to make informed decisions.
 
-# Checkout & Payment – Organizer
+### Checkout & Payment – Organizer
 
 Event organizers can manage attendee payments, including handling refunds for cancellations or disputes, ensuring trust and transparency with customers.
 
