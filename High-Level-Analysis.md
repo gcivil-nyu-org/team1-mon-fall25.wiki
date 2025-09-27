@@ -41,10 +41,10 @@ Provide oversight and support to ensure smooth operation for both organizers and
 SimpleTix empowers administrators to safeguard the platform’s quality, uphold compliance, and maintain trust across the event ecosystem.
 
 # Epics
-
 ##  Accounts
 
-Organizers can register, log in, and manage their accounts. They can also edit their profile information, secure their accounts, and delete accounts when necessary.
+### Organizer
+>Event Organizers can register, log in, and manage their accounts. They can also edit their profile information, secure their accounts, and delete accounts when necessary.
 
 - As an event organizer, I want to create an account by providing an email and password so that I can manage events on the platform.
 
@@ -58,9 +58,15 @@ Organizers can register, log in, and manage their accounts. They can also edit t
 
 - As an event organizer, I want to delete my account so that I can permanently remove my information from the system.
 
+### Administrator
+>Administrators can perform CRUD operations on user accounts, enabling them to create, update, maintain, or remove accounts as necessary to keep the platform accurate and secure.
+
+- As an admin, I want to be able to perform CRUD operations on accounts, so that accounts can be maintained or removed as necessary.
+
 ## Events
 
-Event organizers can manage all aspects of their events, including details, attendees, tickets, media, and communications with participants. They can also handle flagged events and waitlists to ensure smooth operations.
+### Organizer
+>Event Organizers can manage all aspects of their events, including details, attendees, tickets, media, and communications with participants. They can also handle flagged events and waitlists to ensure smooth operations.
 
 - As an event organizer, I want to edit event details so that attendees always see the most current and correct information.
 
@@ -80,9 +86,26 @@ Event organizers can manage all aspects of their events, including details, atte
 
 - As an event organizer, I want to set event reminders so that attendees are notified before the event and no-shows are reduced.
 
+### Administrator
+>Administrators can manage the integrity of the platform by performing CRUD operations on events, flagging events that violate guidelines, and overseeing remediation. They can also return flagged events to the event list once resolved or remove them if necessary.
+
+- As an admin, I want to be able to flag an event if it is in violation of our guidelines so that flagged events will be removed from the event list until remediated
+
+- As an admin, I want to be able to return a flagged event to a normal state or request additional remediation from an event organizer so that a flagged event will eventually e returned to the event list after remediation or removed if necessary.
+
+- As an admin, I want to be able to perform CRUD operations on events, so that events can be maintained or removed as necessary.
+
+## Tickets
+
+### Administrator
+>Administrators can update the status of tickets, allowing them to be redeemed, revoked, or reinstated as necessary to ensure accurate event access and attendee management.
+
+- As an admin, I want to be able to update the status of a ticket, so that a ticket can be appropriately remeemed, revoked, or reinstated as necessary.
+
 ##  Insights
 
-Event organizers can gather feedback after events and track key metrics like ticket sales, revenue, and attendance in order to improve performance and make business decisions.
+### Organizer
+>Event Organizers can gather feedback after events and track key metrics like ticket sales, revenue, and attendance in order to improve performance and make business decisions.
 
 - As an event organizer, I want to collect feedback so that I can gather attendee ratings and comments to improve future events.
 
@@ -90,7 +113,8 @@ Event organizers can gather feedback after events and track key metrics like tic
 
 ## Checkout & Payment
 
-Event organizers can manage attendee payments, including handling refunds for cancellations or disputes, ensuring trust and transparency with customers.
+### Organizer
+>Event Organizers can manage attendee payments, including handling refunds for cancellations or disputes, ensuring trust and transparency with customers.
 
 - As an event organizer, I want to issue refunds so that attendees are reimbursed for canceled or disputed tickets and trust the platform.
 
