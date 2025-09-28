@@ -43,6 +43,11 @@ SimpleTix empowers administrators to safeguard the platform’s quality, uphold 
 # Epics
 ##  Accounts
 
+### Attendee
+>Event Attendees can browse events as guests or create an account for a more personalized experience. With an account, they can manage their profile, securely access purchased tickets, receive event updates, and share feedback. They can also update account details or delete their account at any time.
+
+- As an attendee, I want to purchase using just my email without creating an account, so that I can check out quickly with minimal friction.
+
 ### Organizer
 >Event Organizers can register, log in, and manage their accounts. They can also edit their profile information, secure their accounts, and delete accounts when necessary.
 
@@ -64,6 +69,23 @@ SimpleTix empowers administrators to safeguard the platform’s quality, uphold 
 - As an admin, I want to be able to perform CRUD operations on accounts, so that accounts can be maintained or removed as necessary.
 
 ## Events
+
+### Attendee
+>Attendees can be search, filter, and view events based on criteria like date, time, type, price, or popularity. Each event includes details such as descriptions, images, schedules, and ticket options.
+
+- As an attendee, I want to see date/time, venue, description, ticket types, and pricing/fees, so that I can decide whether the event suits me.
+
+- As an attendee, I want to choose the performance date/time I’ll attend, so that my order is booked for the correct session.
+
+- As an attendee, I want to pick a ticket type (GA/Premium/VIP) and quantity, so that I purchase the experience I want within available capacity.
+
+- As an attendee, I want to search by title/artist/venue, so that I can quickly find relevant events.
+
+- As an attendee, I want to filter events by dates and location, so that I only see options that fit my schedule and area.
+
+- As an attendee, I want to filter for events that offer my preferred ticket type, so that I can focus on the experience level I want.
+
+- As an attendee, I want to see remaining tickets or “Sold out” and be blocked from buying when unavailable, so that I don’t waste time on impossible purchases.
 
 ### Organizer
 >Event Organizers can manage all aspects of their events, including details, attendees, tickets, media, and communications with participants. They can also handle flagged events and waitlists to ensure smooth operations.
@@ -97,6 +119,11 @@ SimpleTix empowers administrators to safeguard the platform’s quality, uphold 
 
 ## Tickets
 
+### Attendee
+>Attendees can browse and purchase tickets for events through a secure checkout process. With or without an account, they can view ticket options, complete transactions, and receive digital tickets.
+
+- As an attendee, I want to see an order confirmation with next steps, so that I know the purchase worked and what to expect.
+
 ### Administrator
 >Administrators can update the status of tickets, allowing them to be redeemed, revoked, or reinstated as necessary to ensure accurate event access and attendee management.
 
@@ -112,6 +139,13 @@ SimpleTix empowers administrators to safeguard the platform’s quality, uphold 
 - As an event organizer, I want to generate sales reports so that I can view revenue, tickets sold, and attendance metrics to make informed decisions.
 
 ## Checkout & Payment
+
+### Attendee
+>Attendees can purchase tickets through a secure and streamlined checkout process. They can select ticket types, enter payment details, and complete transactions using supported payment methods.
+
+- As an attendee, I want to start checkout with my email, selected date/type, and quantity, so that my order is created and I can proceed to payment.
+
+- As an attendee, I want to review the full total (tickets + fees/taxes) and pay securely, so that I know the cost and can complete payment with confidence.
 
 ### Organizer
 >Event Organizers can manage attendee payments, including handling refunds for cancellations or disputes, ensuring trust and transparency with customers.
