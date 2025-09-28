@@ -124,6 +124,8 @@ SimpleTix empowers administrators to safeguard the platform’s quality, uphold 
 
 - As an attendee, I want to see an order confirmation with next steps, so that I know the purchase worked and what to expect.
 
+- As an attendee, I want to receive my tickets by email as a PDF with unique QR codes, so that I can access and present them easily.
+
 ### Administrator
 >Administrators can update the status of tickets, allowing them to be redeemed, revoked, or reinstated as necessary to ensure accurate event access and attendee management.
 
