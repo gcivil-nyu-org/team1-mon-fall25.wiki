@@ -41,7 +41,7 @@ Provide oversight and support to ensure smooth operation for both organizers and
 SimpleTix empowers administrators to safeguard the platform’s quality, uphold compliance, and maintain trust across the event ecosystem.
 
 # Epics
-##  Accounts
+##  Manage Accounts
 
 ### Attendee
 >Event Attendees can browse events as guests or create an account for a more personalized experience. With an account, they can manage their profile, securely access purchased tickets, receive event updates, and share feedback. They can also update account details or delete their account at any time.
@@ -68,7 +68,7 @@ SimpleTix empowers administrators to safeguard the platform’s quality, uphold 
 
 - As an admin, I want to be able to perform CRUD operations on accounts, so that accounts can be maintained or removed as necessary.
 
-## Events
+## Manage Events
 
 ### Attendee
 >Attendees can be search, filter, and view events based on criteria like date, time, type, price, or popularity. Each event includes details such as descriptions, images, schedules, and ticket options.
@@ -117,7 +117,7 @@ SimpleTix empowers administrators to safeguard the platform’s quality, uphold 
 
 - As an admin, I want to be able to perform CRUD operations on events, so that events can be maintained or removed as necessary.
 
-## Tickets
+## Manage Tickets
 
 ### Attendee
 >Attendees can browse and purchase tickets for events through a secure checkout process. With or without an account, they can view ticket options, complete transactions, and receive digital tickets.
@@ -131,7 +131,7 @@ SimpleTix empowers administrators to safeguard the platform’s quality, uphold 
 
 - As an admin, I want to be able to update the status of a ticket, so that a ticket can be appropriately remeemed, revoked, or reinstated as necessary.
 
-##  Insights
+##  Get Insights
 
 ### Organizer
 >Event Organizers can gather feedback after events and track key metrics like ticket sales, revenue, and attendance in order to improve performance and make business decisions.
@@ -140,7 +140,7 @@ SimpleTix empowers administrators to safeguard the platform’s quality, uphold 
 
 - As an event organizer, I want to generate sales reports so that I can view revenue, tickets sold, and attendance metrics to make informed decisions.
 
-## Checkout & Payment
+## Manage Checkout & Payment
 
 ### Attendee
 >Attendees can purchase tickets through a secure and streamlined checkout process. They can select ticket types, enter payment details, and complete transactions using supported payment methods.
