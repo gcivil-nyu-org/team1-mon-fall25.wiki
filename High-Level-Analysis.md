@@ -94,6 +94,8 @@ SimpleTix empowers administrators to safeguard the platform’s quality, uphold 
 - As an event organizer, I want to perform CRUD operations for events details so that events can be managed.
   
   - As an event organizer, I want to edit event details so that attendees always see the most current and correct information.
+  
+  - As an event organizer, I want to edit event details so that attendees always see the most current and correct information.
 
   - As an event organizer, I want to manage tickets and capacity so that I can prevent overbooking and manage seating or venue limits.
 
