@@ -131,7 +131,7 @@ SimpleTix empowers administrators to safeguard the platform’s quality, uphold 
 
 - As an admin, I want to be able to update the status of a ticket, so that a ticket can be appropriately remeemed, revoked, or reinstated as necessary.
 
-##  Get Insights
+##  Manage Insights
 
 ### Organizer
 >Event Organizers can gather feedback after events and track key metrics like ticket sales, revenue, and attendance in order to improve performance and make business decisions.
