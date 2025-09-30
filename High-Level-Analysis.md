@@ -91,16 +91,17 @@ SimpleTix empowers administrators to safeguard the platform’s quality, uphold 
 
 ### Organizer
 >Event Organizers can manage all aspects of their events, including details, attendees, tickets, media, and communications with participants. They can also handle flagged events and waitlists to ensure smooth operations.
+- As an event organizer, I want to perform CRUD operations for events details so that events can be managed.
+  
+  - As an event organizer, I want to edit event details so that attendees always see the most current and correct information.
 
-- As an event organizer, I want to edit event details so that attendees always see the most current and correct information.
+  - As an event organizer, I want to manage tickets and capacity so that I can prevent overbooking and manage seating or venue limits.
 
-- As an event organizer, I want to cancel a scheduled event so that attendees know it will not take place and can plan accordingly.
+  - As an event organizer, I want to cancel a scheduled event so that attendees know it will not take place and can plan accordingly.
 
 - As an event organizer, I want to view the attendee list so that I can track interest and prepare accordingly.
 
 - As an event organizer, I want to send an update to attendees so that everyone gets important changes or reminders quickly.
-
-- As an event organizer, I want to manage tickets and capacity so that I can prevent overbooking and manage seating or venue limits.
 
 - As an event organizer, I want to respond to flagged events so that I can ensure compliance with platform guidelines and reinstate my event.
 
