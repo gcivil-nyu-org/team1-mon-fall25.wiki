@@ -1,3 +1,4 @@
 # High Level Design
 ## Organizer Event Creation
-<img width="798" height="745" alt="Screenshot 2025-10-01 at 11 28 38 PM" src="https://github.com/user-attachments/assets/614591a6-1c09-4180-a1e4-801f28eabf15" />
+
+<img width="1275" height="826" alt="Screenshot 2025-10-02 at 9 52 48 PM" src="https://github.com/user-attachments/assets/f5a5087c-2742-41ec-bb10-4cd4cc0b5de6" />
