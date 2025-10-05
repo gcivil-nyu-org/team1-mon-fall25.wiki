@@ -4,7 +4,7 @@
 
 ### [Issue 42](https://github.com/gcivil-nyu-org/team1-mon-fall25/issues/42)
 > As an event organizer, I want to create event details so that attendees can see the description.
-<img width="1219" height="822" alt="issue_42" src="https://github.com/user-attachments/assets/30d119de-7ba9-4bf2-ba7d-05271963d412" />
+<img width="836" height="534" alt="Screenshot 2025-10-05 at 3 56 06 PM" src="https://github.com/user-attachments/assets/00340b8c-4300-45f4-8db8-54ec81364867" />
 
 ## Attendee
 
